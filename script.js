@@ -1,0 +1,1 @@
+console.log("Landing profesional cargada correctamente.");
